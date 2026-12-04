@@ -1,0 +1,109 @@
+{
+  "all_checks_pass": true,
+  "max_networkx_err": 4.93723117944711e-13,
+  "one_way_door": [
+    {
+      "alpha": 0.5,
+      "n_edits_no_dangling": 3,
+      "max_change_no_dangling": 0.0,
+      "n_edits_making_dangling": 3,
+      "max_change_making_dangling": 0.03524512587544956,
+      "change_after_adding_5_to_1": 0.04743398106626806
+    },
+    {
+      "alpha": 0.6,
+      "n_edits_no_dangling": 3,
+      "max_change_no_dangling": 0.0,
+      "n_edits_making_dangling": 3,
+      "max_change_making_dangling": 0.05198326708081932,
+      "change_after_adding_5_to_1": 0.060691648159996725
+    },
+    {
+      "alpha": 0.7,
+      "n_edits_no_dangling": 3,
+      "max_change_no_dangling": 0.0,
+      "n_edits_making_dangling": 3,
+      "max_change_making_dangling": 0.0754583892986829,
+      "change_after_adding_5_to_1": 0.07706189884638498
+    },
+    {
+      "alpha": 0.8,
+      "n_edits_no_dangling": 3,
+      "max_change_no_dangling": 0.0,
+      "n_edits_making_dangling": 3,
+      "max_change_making_dangling": 0.10942562461813839,
+      "change_after_adding_5_to_1": 0.09865264298614125
+    },
+    {
+      "alpha": 0.85,
+      "n_edits_no_dangling": 3,
+      "max_change_no_dangling": 0.0,
+      "n_edits_making_dangling": 3,
+      "max_change_making_dangling": 0.1324361858831346,
+      "change_after_adding_5_to_1": 0.11261701770945828
+    },
+    {
+      "alpha": 0.9,
+      "n_edits_no_dangling": 3,
+      "max_change_no_dangling": 0.0,
+      "n_edits_making_dangling": 3,
+      "max_change_making_dangling": 0.16145246929072649,
+      "change_after_adding_5_to_1": 0.12987153443172686
+    },
+    {
+      "alpha": 0.95,
+      "n_edits_no_dangling": 3,
+      "max_change_no_dangling": 0.0,
+      "n_edits_making_dangling": 3,
+      "max_change_making_dangling": 0.1991103309284995,
+      "change_after_adding_5_to_1": 0.15200464726904483
+    },
+    {
+      "alpha": 0.99,
+      "n_edits_no_dangling": 3,
+      "max_change_no_dangling": 0.0,
+      "n_edits_making_dangling": 3,
+      "max_change_making_dangling": 0.23843182997492568,
+      "change_after_adding_5_to_1": 0.17503714417082478
+    }
+  ],
+  "simulation": [
+    {
+      "network": "Example",
+      "alpha": 0.85,
+      "T": 200000,
+      "l1_error": 0.005297434131415077
+    },
+    {
+      "network": "Cycle",
+      "alpha": 0.85,
+      "T": 200000,
+      "l1_error": 0.0019199999999999773
+    },
+    {
+      "network": "Star",
+      "alpha": 0.85,
+      "T": 200000,
+      "l1_error": 0.001973513513513492
+    },
+    {
+      "network": "Bridge",
+      "alpha": 0.85,
+      "T": 200000,
+      "l1_error": 0.0006802071495144446
+    },
+    {
+      "network": "Dangling",
+      "alpha": 0.85,
+      "T": 200000,
+      "l1_error": 0.002628121035225889
+    },
+    {
+      "network": "Crossover",
+      "alpha": 0.85,
+      "T": 200000,
+      "l1_error": 0.006049150382327881
+    }
+  ],
+  "crossover_alpha": 0.8265504643183723
+}

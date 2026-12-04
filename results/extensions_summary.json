@@ -1,0 +1,12 @@
+{
+  "bound_holds_all": true,
+  "max_ratio": 0.5733113673805601,
+  "median_ratio": 0.1369726211849192,
+  "n_edits": 1216,
+  "crossover": {
+    "max_error_closed_form_vs_solver": 2.220446049250313e-16,
+    "crossing_alpha": 0.8265504643183723
+  },
+  "sim_max_error": 0.01918013108386951,
+  "sim_n_runs": 99
+}
